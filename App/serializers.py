@@ -22,8 +22,8 @@ class OrderSerializer(serializers.ModelSerializer):
         fields="__all__"
         read_only_fields=['id','owner','order_date']
 
-    def validate_quantity(self,value):
-        if self.quantity==0:
-            raise serializers.ValidationError("quantity must be greater than 0")
-        return value
+    # def validate_quantity(self,value):
+    #     if self.quantity==0:
+    #         raise serializers.ValidationError("quantity must be greater than 0")
+    #     return value
 

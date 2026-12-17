@@ -4,7 +4,7 @@ POST http://127.0.0.1:8000/register
 Content-Type: application/json
 
 {
-    "username":"aishu",
+    "username":"aishuu",
     "password":"password"
 
 }
@@ -16,10 +16,11 @@ POST http://127.0.0.1:8000/login
 Content-Type: application/json
 
 {
-    "username":"aishu",
+    "username":"aishuu",
     "password":"password"
 }
 
+###
 @token = f18174caf830307744873efb3d172d4925b15e5a
 
 # Category Create View
@@ -54,7 +55,7 @@ Authorization: Token {{token}}
 
 # Order Update View
 ###
-PUT http://127.0.0.1:8000/order/1
+PUT http://127.0.0.1:8000/order/2
 Content-Type: application/json
 Authorization: Token {{token}}
 
@@ -80,6 +81,6 @@ Authorization: Token {{token}}
 
 # Order Delete View
 ###
-DELETE http://127.0.0.1:8000/order/1
+DELETE http://127.0.0.1:8000/order/2
 Authorization: Token {{token}}
 
