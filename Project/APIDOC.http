@@ -1,0 +1,85 @@
+# User Register View
+###
+POST http://127.0.0.1:8000/register
+Content-Type: application/json
+
+{
+    "username":"aishu",
+    "password":"password"
+
+}
+
+
+# User Login View
+###
+POST http://127.0.0.1:8000/login
+Content-Type: application/json
+
+{
+    "username":"aishu",
+    "password":"password"
+}
+
+@token = f18174caf830307744873efb3d172d4925b15e5a
+
+# Category Create View
+###
+POST http://127.0.0.1:8000/category
+Content-Type: application/json
+Authorization: Token {{token}}
+
+{
+    "category_name":"Beverages"
+}
+
+# Order Create View
+###
+POST http://127.0.0.1:8000/order
+Content-Type: application/json
+Authorization: Token {{token}}
+
+{
+    "category":"Dessert",
+    "customer_name":"manju",
+    "food_name":"ice cream",
+    "quantity":1,
+    "price":70,
+    "delivery_address":"tirur"
+}
+
+# Order List View
+###
+GET http://127.0.0.1:8000/order
+Authorization: Token {{token}}
+
+# Order Update View
+###
+PUT http://127.0.0.1:8000/order/1
+Content-Type: application/json
+Authorization: Token {{token}}
+
+{
+    "id": 1,
+    "owner": "aishu",
+    "customer_name": "aju",
+    "food_name": "Biriyani",
+    "category": "Main course",
+    "quantity": 1,
+    "price": "180.0",
+    "order_date": "2026-12-17",
+    "delivery_address": "calicut",
+    "status": "confirmed"
+}
+
+# Retrieve Order 
+###
+GET http://127.0.0.1:8000/order/2
+Authorization: Token {{token}}
+
+
+
+# Order Delete View
+###
+DELETE http://127.0.0.1:8000/order/1
+Authorization: Token {{token}}
+
